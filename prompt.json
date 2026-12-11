@@ -44,29 +44,6 @@
       ]
     },
     {
-      "id": "impure",
-      "description": "Inside an impure nix-shell: symbol and name in yellow.",
-      "when": {
-        "envs": "nix"
-      },
-      "sample": [
-        {
-          "text": "{PR_NIX_SHELL_SYMBOL} ",
-          "style": [
-            "yellow",
-            "bold"
-          ]
-        },
-        {
-          "text": "shell",
-          "style": [
-            "yellow",
-            "bold"
-          ]
-        }
-      ]
-    },
-    {
       "id": "hidden",
       "description": "Not inside a nix-shell.",
       "sample": []
