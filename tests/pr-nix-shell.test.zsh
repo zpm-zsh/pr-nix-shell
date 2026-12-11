@@ -9,7 +9,7 @@ load_plugin pr-nix-shell
 run_hooks
 assert_eq '' "$pr_nix_shell" 'hidden outside nix-shell'
 
-export IN_NIX_SHELL=pure
+export IN_NIX_SHELL=impure
 run_hooks
 assert_match 'nix-shell' "$(plain "$pr_nix_shell")" 'fallback label without $name'
 assert_match '^ ' "$(plain "$pr_nix_shell")" 'starts with one space'

@@ -21,8 +21,8 @@
   },
   "variants": [
     {
-      "id": "pure",
-      "description": "Inside a pure nix-shell: symbol and name in blue.",
+      "id": "impure",
+      "description": "Inside nix develop or an impure nix-shell: symbol and name in yellow.",
       "when": {
         "envs": "nix"
       },
@@ -30,14 +30,14 @@
         {
           "text": "{PR_NIX_SHELL_SYMBOL} ",
           "style": [
-            "blue",
+            "yellow",
             "bold"
           ]
         },
         {
           "text": "shell",
           "style": [
-            "blue",
+            "yellow",
             "bold"
           ]
         }
