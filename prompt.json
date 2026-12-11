@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "plugin": "zpm-zsh/pr-nix-shell",
+  "name": "Nix shell",
+  "description": "Nix shell indicator with the shell name, shown inside nix-shell or nix develop.",
+  "target": "segment",
+  "variable": "pr_nix_shell",
+  "async": true,
+  "requires": {
+    "plugins": [
+      "zpm-zsh/colors"
+    ],
+    "commands": []
+  },
+  "settings": {
+    "PR_NIX_SHELL_SYMBOL": {
+      "type": "string",
+      "default": "",
+      "description": "Symbol before the shell name."
+    }
+  },
+  "variants": [
+    {
+      "id": "pure",
+      "description": "Inside a pure nix-shell: symbol and name in blue.",
+      "when": {
+        "envs": "nix"
+      },
+      "sample": [
+        {
+          "text": "{PR_NIX_SHELL_SYMBOL} ",
+          "style": [
+            "blue",
+            "bold"
+          ]
+        },
+        {
+          "text": "shell",
+          "style": [
+            "blue",
+            "bold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "impure",
+      "description": "Inside an impure nix-shell: symbol and name in yellow.",
+      "when": {
+        "envs": "nix"
+      },
+      "sample": [
+        {
+          "text": "{PR_NIX_SHELL_SYMBOL} ",
+          "style": [
+            "yellow",
+            "bold"
+          ]
+        },
+        {
+          "text": "shell",
+          "style": [
+            "yellow",
+            "bold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hidden",
+      "description": "Not inside a nix-shell.",
+      "sample": []
+    }
+  ]
+}
